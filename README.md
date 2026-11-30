@@ -1,6 +1,6 @@
 # 🗂️ Hatogaya_git_control — hatogayait-AX リポジトリ管理
 
-> 最終更新: 2026-11-23 04:40 UTC | 合計: 29件
+> 最終更新: 2026-11-30 05:00 UTC | 合計: 29件
 
 全リポジトリの一覧・管理ツールをまとめたハブリポジトリ。**このREADMEは毎週月曜日に自動更新されます。**
 
@@ -19,6 +19,13 @@
 ---
 
 ## リポジトリ一覧 (29件)
+
+### 🤖 AI・自動化系
+
+| リポジトリ | 公開 | アーカイブ | 説明 | 最終更新 | リンク |
+|-----------|------|-----------|------|----------|--------|
+| Google_comment_auto_reply_product | 🔒 | ✅ | 医療・介護施設（はとがや病院・老健ねぎしケアセンター・あずま在宅クリニック）のGoogle口コミに、毎日8〜19時の毎正時にGemini Proで返信案を作成し、メールの承認ボタンで投稿するボット（Cloud Run）＋返信用LLMの比較POC | 2026-11-22 | [link](https://github.com/hatogayait-AX/Google_comment_auto_reply_product) |
+| azuma_care_questionnaire_product | 🔒 | ✅ | あずま在宅クリニック｜ケアマネジャー向け匿名アンケートサイト（Firebase Hosting + Google Apps Script） | 2026-11-22 | [link](https://github.com/hatogayait-AX/azuma_care_questionnaire_product) |
 
 ### 🏥 Hatogaya系
 
@@ -52,13 +59,6 @@
 |-----------|------|-----------|------|----------|--------|
 | Negishi_homecare_HP | 🔒 | ✅ | 介護老人保健施設「老健ねぎしケアセンター」公式サイト（Firebase Hosting + Cloud Functions） | 2026-11-22 | [link](https://github.com/hatogayait-AX/Negishi_homecare_HP) |
 | azuma-visit-clinic-hp | 🔒 | ✅ | あずま在宅クリニック（はとがや病院グループ）公式サイト｜Next.js 15 + microCMS、Firebase Hosting で公開 | 2026-11-22 | [link](https://github.com/hatogayait-AX/azuma-visit-clinic-hp) |
-
-### 🤖 AI・自動化系
-
-| リポジトリ | 公開 | アーカイブ | 説明 | 最終更新 | リンク |
-|-----------|------|-----------|------|----------|--------|
-| Google_comment_auto_reply_product | 🔒 | ✅ | 医療・介護施設（はとがや病院・老健ねぎしケアセンター・あずま在宅クリニック）のGoogle口コミに、毎日8〜19時の毎正時にGemini Proで返信案を作成し、メールの承認ボタンで投稿するボット（Cloud Run）＋返信用LLMの比較POC | 2026-11-22 | [link](https://github.com/hatogayait-AX/Google_comment_auto_reply_product) |
-| azuma_care_questionnaire_product | 🔒 | ✅ | あずま在宅クリニック｜ケアマネジャー向け匿名アンケートサイト（Firebase Hosting + Google Apps Script） | 2026-11-22 | [link](https://github.com/hatogayait-AX/azuma_care_questionnaire_product) |
 
 ### 📦 その他
 
