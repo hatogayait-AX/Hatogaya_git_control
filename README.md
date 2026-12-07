@@ -1,6 +1,6 @@
 # 🗂️ Hatogaya_git_control — hatogayait-AX リポジトリ管理
 
-> 最終更新: 2026-11-30 05:00 UTC | 合計: 29件
+> 最終更新: 2026-12-07 05:05 UTC | 合計: 29件
 
 全リポジトリの一覧・管理ツールをまとめたハブリポジトリ。**このREADMEは毎週月曜日に自動更新されます。**
 
@@ -19,13 +19,6 @@
 ---
 
 ## リポジトリ一覧 (29件)
-
-### 🤖 AI・自動化系
-
-| リポジトリ | 公開 | アーカイブ | 説明 | 最終更新 | リンク |
-|-----------|------|-----------|------|----------|--------|
-| Google_comment_auto_reply_product | 🔒 | ✅ | 医療・介護施設（はとがや病院・老健ねぎしケアセンター・あずま在宅クリニック）のGoogle口コミに、毎日8〜19時の毎正時にGemini Proで返信案を作成し、メールの承認ボタンで投稿するボット（Cloud Run）＋返信用LLMの比較POC | 2026-11-22 | [link](https://github.com/hatogayait-AX/Google_comment_auto_reply_product) |
-| azuma_care_questionnaire_product | 🔒 | ✅ | あずま在宅クリニック｜ケアマネジャー向け匿名アンケートサイト（Firebase Hosting + Google Apps Script） | 2026-11-22 | [link](https://github.com/hatogayait-AX/azuma_care_questionnaire_product) |
 
 ### 🏥 Hatogaya系
 
@@ -52,6 +45,13 @@
 | hatogaya_jotform_product | 🔒 | ✅ | はとがや病院 患者満足度調査フォーム | 2026-10-13 | [link](https://github.com/hatogayait-AX/hatogaya_jotform_product) |
 | hatogaya_jobhunting | 🔒 | ✅ | 医療法人あかつき会（はとがや病院）採用サイト＆人事向け応募者管理システム（Next.js + Supabase） | 2026-10-13 | [link](https://github.com/hatogayait-AX/hatogaya_jobhunting) |
 | Hatogaya_talent_management | 🔒 | ✅ | jinjer × Claude APIで構築した人材管理システム。 | 2026-10-13 | [link](https://github.com/hatogayait-AX/Hatogaya_talent_management) |
+
+### 🤖 AI・自動化系
+
+| リポジトリ | 公開 | アーカイブ | 説明 | 最終更新 | リンク |
+|-----------|------|-----------|------|----------|--------|
+| Google_comment_auto_reply_product | 🔒 | ✅ | 医療・介護施設（はとがや病院・老健ねぎしケアセンター・あずま在宅クリニック）のGoogle口コミに、毎日8〜19時の毎正時にGemini Proで返信案を作成し、メールの承認ボタンで投稿するボット（Cloud Run）＋返信用LLMの比較POC | 2026-11-22 | [link](https://github.com/hatogayait-AX/Google_comment_auto_reply_product) |
+| azuma_care_questionnaire_product | 🔒 | ✅ | あずま在宅クリニック｜ケアマネジャー向け匿名アンケートサイト（Firebase Hosting + Google Apps Script） | 2026-11-22 | [link](https://github.com/hatogayait-AX/azuma_care_questionnaire_product) |
 
 ### 🏢 クリニック・法人HP系
 
